@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "perfloop",
+  "type": "mcp",
+  "name": "Perfloop",
+  "tagline": "Always-on engineering. Every change proven.",
+  "description": "Performance improvements, bug fixes and security repairs in your code, each with proof.",
+  "author": { "name": "Perfloop" },
+  "tags": ["software"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["perfloop", "--transport", "http", "https://app.perfloop.ai/mcp"]
+  },
+  "icon": "./icon.svg",
+  "homepage": "https://perfloop.ai",
+  "repo": "https://github.com/perfloop/plugins"
+}
